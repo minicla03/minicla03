@@ -1,34 +1,41 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:134e5e,100:2ec4b6&height=200&section=header&text=Claudio%20Mininno&fontSize=45&fontColor=ffffff&desc=AI%20for%20Healthcare%20%E2%80%A2%20Surgical%20Computer%20Vision&descAlignVertical=65&descSize=16&animation=fadeIn" width="100%"/>
+
 <div align="center">
 
-# 👋 Hi, I'm Claudio Mininno
+<a href="https://github.com/minicla03">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2EC4B6&center=true&vCenter=true&width=620&lines=Building+AI+that+supports+clinicians+%F0%9F%A9%BA;Real-time+surgical+computer+vision+%F0%9F%94%AC;From+research+to+working+software+%E2%9A%99%EF%B8%8F" />
+</a>
 
-### 🎓 Artificial Intelligence Student @ Unimore | 💻 Software Engineer
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/[tuo-profilo]](https://www.linkedin.com/in/claudio-mininno-82449a381/))
+[![Email](https://img.shields.io/badge/Email-2EC4B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mininnoclaudio@gmail.com)
 
 </div>
 
+---
 
 ## 👨‍💻 About Me
+
+I'm a Computer Engineer specializing in **Artificial Intelligence** at **Unimore**, with a clear direction:
+**applying AI to medicine, where models must be accurate, fast and trustworthy.**
+My software engineering background helps me turn research ideas into systems that actually run.
 
 ```python
 class ClaudioMininno:
     def __init__(self):
-        self.name = "Claudio Mininno"
         self.education = [
-            "B.Sc. Computer Engineering @ Unisannio",  # Laurea Triennale
-            "M.Sc. Artificial Intelligence Engineering @ Unimore"         # In corso
+            "B.Sc. Computer Engineering @ Unisannio",
+            "M.Sc. Artificial Intelligence Engineering @ Unimore",  # in progress
         ]
-        self.passion = ["Software Architecture", "Big Data", "Mobile Dev"]
-        self.current_focus = "Building scalable AI-driven apps"
+        self.research_interests = [
+            "Medical Image Analysis",
+            "Surgical Computer Vision",
+            "Efficient & Real-Time Inference",
+            "Trustworthy AI in Healthcare",
+        ]
+        self.current_focus = "Real-time blood segmentation in surgical video"
 
-    def get_skills(self):
-        return {
-            "Core": ["Python", "Java", "Kotlin"],
-            "Data": ["Pandas", "SQL/NoSQL"],
-            "AI": ["LangChain", "LLMs", "TensorFlow", "SkLearn"]
-        }
-
-    def goal(self):
-        return "Transforming raw data into actionable products."
+    def mission(self):
+        return "Building AI that supports clinicians, not replaces them."
 ```
 
 ---
@@ -37,30 +44,20 @@ class ClaudioMininno:
 
 <div align="center">
 
-### 🧠 AI & Data Science
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F61?style=for-the-badge&logo=tensorflow&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+**🧠 AI & Medical Imaging**<br/><br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&theme=dark" /><br/>
+![MONAI](https://img.shields.io/badge/MONAI-2EC4B6?style=flat-square&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-### 💻 Frontend & Mobile
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=android&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<br/>
 
-### ⚙️ Backend & Database
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+**⚙️ Software Engineering**<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,kotlin,spring,androidstudio,react,tailwind,nodejs,ts,mongodb,mysql,git&theme=dark" />
 
 </div>
+
 
 ---
 
